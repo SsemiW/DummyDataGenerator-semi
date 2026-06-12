@@ -1,0 +1,33 @@
+# Visual Studio build output
+x64/
+x86/
+Debug/
+Release/
+ipch/
+
+# Visual Studio temp/cache files
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.aps
+*.ncb
+*.vspscc
+*.vssscc
+.vs/
+
+# Build intermediates
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.log
+*.recipe
+*.tlog
+FileListAbsolute.txt
+*.ipch
+*.idb
+
+# DummyDat temp files
+DummyDat.*
+*.5c3e3a6d*

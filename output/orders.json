@@ -1,0 +1,242 @@
+[
+    {
+        "id": 1,
+        "sampleId": 3,
+        "customerName": "삼성전자",
+        "quantity": 86,
+        "status": "RESERVED",
+        "createdAt": "2026-06-01 08:00:00"
+    },
+    {
+        "id": 2,
+        "sampleId": 3,
+        "customerName": "피에스케이홀딩스",
+        "quantity": 411,
+        "status": "RESERVED",
+        "createdAt": "2026-06-01 11:12:00"
+    },
+    {
+        "id": 3,
+        "sampleId": 8,
+        "customerName": "한미반도체",
+        "quantity": 56,
+        "status": "PRODUCING",
+        "createdAt": "2026-06-02 14:24:00"
+    },
+    {
+        "id": 4,
+        "sampleId": 2,
+        "customerName": "마이크론코리아",
+        "quantity": 209,
+        "status": "RESERVED",
+        "createdAt": "2026-06-03 17:36:00"
+    },
+    {
+        "id": 5,
+        "sampleId": 3,
+        "customerName": "인텔코리아",
+        "quantity": 264,
+        "status": "RESERVED",
+        "createdAt": "2026-06-04 10:48:00"
+    },
+    {
+        "id": 6,
+        "sampleId": 5,
+        "customerName": "네패스아크",
+        "quantity": 384,
+        "status": "PRODUCING",
+        "createdAt": "2026-06-05 14:00:00"
+    },
+    {
+        "id": 7,
+        "sampleId": 2,
+        "customerName": "SK하이닉스",
+        "quantity": 378,
+        "status": "RESERVED",
+        "createdAt": "2026-06-06 17:12:00"
+    },
+    {
+        "id": 8,
+        "sampleId": 5,
+        "customerName": "SK하이닉스",
+        "quantity": 460,
+        "status": "RELEASE",
+        "createdAt": "2026-06-07 10:24:00"
+    },
+    {
+        "id": 9,
+        "sampleId": 7,
+        "customerName": "이오테크닉스",
+        "quantity": 158,
+        "status": "RESERVED",
+        "createdAt": "2026-06-08 13:36:00"
+    },
+    {
+        "id": 10,
+        "sampleId": 3,
+        "customerName": "삼성전자",
+        "quantity": 401,
+        "status": "RESERVED",
+        "createdAt": "2026-06-09 16:48:00"
+    },
+    {
+        "id": 11,
+        "sampleId": 5,
+        "customerName": "DB하이텍",
+        "quantity": 476,
+        "status": "RELEASE",
+        "createdAt": "2026-06-10 10:00:00"
+    },
+    {
+        "id": 12,
+        "sampleId": 6,
+        "customerName": "인텔코리아",
+        "quantity": 136,
+        "status": "CONFIRMED",
+        "createdAt": "2026-06-11 13:12:00"
+    },
+    {
+        "id": 13,
+        "sampleId": 6,
+        "customerName": "네패스아크",
+        "quantity": 178,
+        "status": "PRODUCING",
+        "createdAt": "2026-06-12 16:24:00"
+    },
+    {
+        "id": 14,
+        "sampleId": 8,
+        "customerName": "네패스아크",
+        "quantity": 239,
+        "status": "RESERVED",
+        "createdAt": "2026-06-13 09:36:00"
+    },
+    {
+        "id": 15,
+        "sampleId": 1,
+        "customerName": "인텔코리아",
+        "quantity": 56,
+        "status": "RELEASE",
+        "createdAt": "2026-06-14 12:48:00"
+    },
+    {
+        "id": 16,
+        "sampleId": 8,
+        "customerName": "이오테크닉스",
+        "quantity": 163,
+        "status": "RESERVED",
+        "createdAt": "2026-06-15 16:00:00"
+    },
+    {
+        "id": 17,
+        "sampleId": 6,
+        "customerName": "인텔코리아",
+        "quantity": 331,
+        "status": "RESERVED",
+        "createdAt": "2026-06-16 09:12:00"
+    },
+    {
+        "id": 18,
+        "sampleId": 9,
+        "customerName": "네패스아크",
+        "quantity": 450,
+        "status": "RELEASE",
+        "createdAt": "2026-06-17 12:24:00"
+    },
+    {
+        "id": 19,
+        "sampleId": 1,
+        "customerName": "인텔코리아",
+        "quantity": 488,
+        "status": "RESERVED",
+        "createdAt": "2026-06-18 15:36:00"
+    },
+    {
+        "id": 20,
+        "sampleId": 3,
+        "customerName": "이오테크닉스",
+        "quantity": 418,
+        "status": "RESERVED",
+        "createdAt": "2026-06-19 08:48:00"
+    },
+    {
+        "id": 21,
+        "sampleId": 1,
+        "customerName": "마이크론코리아",
+        "quantity": 119,
+        "status": "RESERVED",
+        "createdAt": "2026-06-20 12:00:00"
+    },
+    {
+        "id": 22,
+        "sampleId": 7,
+        "customerName": "인텔코리아",
+        "quantity": 63,
+        "status": "RELEASE",
+        "createdAt": "2026-06-21 15:12:00"
+    },
+    {
+        "id": 23,
+        "sampleId": 6,
+        "customerName": "솔브레인",
+        "quantity": 267,
+        "status": "PRODUCING",
+        "createdAt": "2026-06-22 08:24:00"
+    },
+    {
+        "id": 24,
+        "sampleId": 4,
+        "customerName": "LG이노텍",
+        "quantity": 264,
+        "status": "RESERVED",
+        "createdAt": "2026-06-23 11:36:00"
+    },
+    {
+        "id": 25,
+        "sampleId": 6,
+        "customerName": "피에스케이홀딩스",
+        "quantity": 47,
+        "status": "CONFIRMED",
+        "createdAt": "2026-06-24 14:48:00"
+    },
+    {
+        "id": 26,
+        "sampleId": 1,
+        "customerName": "한미반도체",
+        "quantity": 335,
+        "status": "RELEASE",
+        "createdAt": "2026-06-25 08:00:00"
+    },
+    {
+        "id": 27,
+        "sampleId": 1,
+        "customerName": "LG이노텍",
+        "quantity": 32,
+        "status": "RELEASE",
+        "createdAt": "2026-06-26 11:12:00"
+    },
+    {
+        "id": 28,
+        "sampleId": 1,
+        "customerName": "네패스아크",
+        "quantity": 153,
+        "status": "CONFIRMED",
+        "createdAt": "2026-06-27 14:24:00"
+    },
+    {
+        "id": 29,
+        "sampleId": 7,
+        "customerName": "DB하이텍",
+        "quantity": 194,
+        "status": "RELEASE",
+        "createdAt": "2026-06-28 17:36:00"
+    },
+    {
+        "id": 30,
+        "sampleId": 1,
+        "customerName": "피에스케이홀딩스",
+        "quantity": 242,
+        "status": "PRODUCING",
+        "createdAt": "2026-06-29 10:48:00"
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "DDR5-8Gb",
+        "avgProductionTime": 89.9,
+        "yield": 51.9
+    },
+    {
+        "id": 2,
+        "name": "DDR5-16Gb",
+        "avgProductionTime": 29.3,
+        "yield": 75.7
+    },
+    {
+        "id": 3,
+        "name": "DDR5-32Gb",
+        "avgProductionTime": 82.8,
+        "yield": 66.4
+    },
+    {
+        "id": 4,
+        "name": "LPDDR5-8Gb",
+        "avgProductionTime": 36.5,
+        "yield": 72.6
+    },
+    {
+        "id": 5,
+        "name": "LPDDR5X-16Gb",
+        "avgProductionTime": 32.9,
+        "yield": 64.4
+    },
+    {
+        "id": 6,
+        "name": "HBM3-24Gb",
+        "avgProductionTime": 89.2,
+        "yield": 81.4
+    },
+    {
+        "id": 7,
+        "name": "HBM3E-36Gb",
+        "avgProductionTime": 60.3,
+        "yield": 58.8
+    },
+    {
+        "id": 8,
+        "name": "V-NAND-256Gb",
+        "avgProductionTime": 102.3,
+        "yield": 79.3
+    },
+    {
+        "id": 9,
+        "name": "V-NAND-512Gb",
+        "avgProductionTime": 67.7,
+        "yield": 71.3
+    },
+    {
+        "id": 10,
+        "name": "QLC-NAND-1Tb",
+        "avgProductionTime": 116.7,
+        "yield": 51.5
+    }
+]
